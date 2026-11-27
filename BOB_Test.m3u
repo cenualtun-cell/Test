@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 group-title="Test",TRT Haber
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Test",TRT Turk
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
